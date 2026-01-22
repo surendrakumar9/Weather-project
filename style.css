@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+   margin: 0;
+   padding: 0; 
+   font-family: "Poppins", sans-serif;
+}
+body{
+    background-color: black;
+}
+.back{
+   display: flex;
+   justify-content: center;
+   align-items: center; 
+}
+.card{
+    width: 300px;
+    height:500px;
+    background-color: rgba(229, 237, 236, 0.288);
+    margin-top: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(6px);
+    box-shadow: 2px 2px 2px black;
+
+}
+.search{
+    display: flex;
+   align-items: center; 
+  justify-content: center;
+  cursor: pointer;
+    
+    
+}
+.search input{
+    padding: 5px 10px; 
+    width: 200px;
+    margin-right: 10px;
+    border-radius: 20px;
+    border: none;
+   }
+#btn{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    padding: 5px;
+    border: none;
+
+}
+.w1{
+    display: flex;
+   justify-content: center;
+   align-items: center;  
+   flex-direction: column;
+}
+.w1 img{
+  width: 200px;
+  margin-top: -40px;
+
+}
+#temp{
+    font-size: 50px;
+    margin-top: -50px;
+}
+#city{
+    font-size: 25px;
+    margin-top: -20px;
+}
+.w2{
+    display: flex;
+  justify-content: space-between;
+   align-items: center; 
+   padding-top: 40px; 
+   
+}
+.humidity{
+   display: flex;
+   justify-content: center;
+   align-items: center;  
+   flex-direction: column; 
+   margin-left: 20px;
+   
+}
+.humidity img{
+    width: 70px;
+}
+.wind img{
+    width: 60px;
+}
+.wind{
+    display: flex;
+   justify-content: center;
+   align-items: center;  
+   flex-direction: column;
+   margin-right: 20px;
+  
+}
+#th{
+    font-size: 20px;
+}
+#wh{
+    font-size: 20px;
+}
+.shape{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(180, 6, 6);
+    position: absolute;
+} 
+.shape:hover{
+    transform: translateX(10px);
+    transition: 1s;
+}
+.shape1{
+    left: 700px;
+    top: 100px;
+    border-top-left-radius: 70px;
+     border-top-right-radius: 30px;
+      border-bottom-left-radius: 30px;
+       border-bottom-right-radius: 30px;
+
+
+
+}
+.shape2{
+    width: 100px;
+    height: 100px;
+    left: 420px;
+    top: 400px;
+    border-top-left-radius: 50px;
+     border-top-right-radius: 30px;
+      border-bottom-left-radius: 30px;
+       border-bottom-right-radius: 30px;
+
+
+
+}
